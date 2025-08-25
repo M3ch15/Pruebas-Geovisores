@@ -1,0 +1,3232 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_018d08bf37a0dabfb96de2ba685fea9e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+    
+                <style>
+                    #float_image_70f5c11a80f737665912d37eb53a66b4 {
+                        position: absolute;
+                        bottom: 85%;
+                        left: 5%;
+                          style: width: 80px; height: 80px;;
+                        }
+                </style>
+            
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_018d08bf37a0dabfb96de2ba685fea9e" ></div>
+        
+    
+            <img id="float_image_70f5c11a80f737665912d37eb53a66b4" alt="float_image"
+                 src="https://raw.githubusercontent.com/ocefpaf/secoora_assets_map/a250729bbcf2ddd12f46912d36c33f7539131bec/secoora_icons/rose.png"
+                 style="z-index: 999999">
+            </img>
+            
+</body>
+<script>
+    
+    
+            var map_018d08bf37a0dabfb96de2ba685fea9e = L.map(
+                "map_018d08bf37a0dabfb96de2ba685fea9e",
+                {
+                    center: [0.0, 0.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 2,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+
+            
+
+        
+    
+            var tile_layer_c4bec5c79600a7df8048b1588ab298d9 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c4bec5c79600a7df8048b1588ab298d9.addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var marker_9efbb090b9da0e77abfe326c4ba85335 = L.marker(
+                [17.2273, 147.1652],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_3c9c02bab1293d6dd32b5f2a85062349 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_72c16ff9ae54c16a0a266c5aebb026c4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3beef5a8cb0ad080a01c2189ca7da143 = $(`<div id="html_3beef5a8cb0ad080a01c2189ca7da143" style="width: 100.0%; height: 100.0%;">Lugar: 269 km NE of Saipan, Northern Mariana Islands <br> Magnitud: 4.7</div>`)[0];
+                popup_72c16ff9ae54c16a0a266c5aebb026c4.setContent(html_3beef5a8cb0ad080a01c2189ca7da143);
+            
+        
+
+        marker_9efbb090b9da0e77abfe326c4ba85335.bindPopup(popup_72c16ff9ae54c16a0a266c5aebb026c4)
+        ;
+
+        
+    
+    
+                marker_9efbb090b9da0e77abfe326c4ba85335.setIcon(icon_3c9c02bab1293d6dd32b5f2a85062349);
+            
+    
+            var marker_dee280a443f7fe4cef4dace6d2e0c6e0 = L.marker(
+                [-56.8127, -25.6599],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_280a348218e1049f66c43bc0dcfc104e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_adf7f7d3abbe2f2ebc79a5a44ade6cbe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8664e85561a581d3b3eb0da401f45fdb = $(`<div id="html_8664e85561a581d3b3eb0da401f45fdb" style="width: 100.0%; height: 100.0%;">Lugar: South Sandwich Islands region <br> Magnitud: 5.2</div>`)[0];
+                popup_adf7f7d3abbe2f2ebc79a5a44ade6cbe.setContent(html_8664e85561a581d3b3eb0da401f45fdb);
+            
+        
+
+        marker_dee280a443f7fe4cef4dace6d2e0c6e0.bindPopup(popup_adf7f7d3abbe2f2ebc79a5a44ade6cbe)
+        ;
+
+        
+    
+    
+                marker_dee280a443f7fe4cef4dace6d2e0c6e0.setIcon(icon_280a348218e1049f66c43bc0dcfc104e);
+            
+    
+            var marker_35b0bdc754bde27c4e1b09f2efc4a02c = L.marker(
+                [-5.449, 152.3028],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_6ec8e447a0d74f33e781f09e955da3a7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f9730df792cc764b68a78e6e19de7b01 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1fe5ccebd80852c30786a043293328b9 = $(`<div id="html_1fe5ccebd80852c30786a043293328b9" style="width: 100.0%; height: 100.0%;">Lugar: 122 km S of Kokopo, Papua New Guinea <br> Magnitud: 4.6</div>`)[0];
+                popup_f9730df792cc764b68a78e6e19de7b01.setContent(html_1fe5ccebd80852c30786a043293328b9);
+            
+        
+
+        marker_35b0bdc754bde27c4e1b09f2efc4a02c.bindPopup(popup_f9730df792cc764b68a78e6e19de7b01)
+        ;
+
+        
+    
+    
+                marker_35b0bdc754bde27c4e1b09f2efc4a02c.setIcon(icon_6ec8e447a0d74f33e781f09e955da3a7);
+            
+    
+            var marker_cf2cfb8384d7ab16d1f19555874f952b = L.marker(
+                [-16.2404, -174.1856],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_e6074c648536fa612b2d4bc000ec6580 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_33017e85fe8c07f3c602dc8899dd6b67 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_49f6de0e7ada893ff2e3fc4955d9858a = $(`<div id="html_49f6de0e7ada893ff2e3fc4955d9858a" style="width: 100.0%; height: 100.0%;">Lugar: 52 km SW of Hihifo, Tonga <br> Magnitud: 4.6</div>`)[0];
+                popup_33017e85fe8c07f3c602dc8899dd6b67.setContent(html_49f6de0e7ada893ff2e3fc4955d9858a);
+            
+        
+
+        marker_cf2cfb8384d7ab16d1f19555874f952b.bindPopup(popup_33017e85fe8c07f3c602dc8899dd6b67)
+        ;
+
+        
+    
+    
+                marker_cf2cfb8384d7ab16d1f19555874f952b.setIcon(icon_e6074c648536fa612b2d4bc000ec6580);
+            
+    
+            var marker_b7abf69895a2e1cedaacf9f0e25a87f6 = L.marker(
+                [31.2952, 141.0092],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_b0c86bfa5dbbf9db87ea1a5996cddfbb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9d5887f4473522bfa408b3b7f947aa26 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8966302565a63a8a90bd738a48d5fed0 = $(`<div id="html_8966302565a63a8a90bd738a48d5fed0" style="width: 100.0%; height: 100.0%;">Lugar: Izu Islands, Japan region <br> Magnitud: 4.6</div>`)[0];
+                popup_9d5887f4473522bfa408b3b7f947aa26.setContent(html_8966302565a63a8a90bd738a48d5fed0);
+            
+        
+
+        marker_b7abf69895a2e1cedaacf9f0e25a87f6.bindPopup(popup_9d5887f4473522bfa408b3b7f947aa26)
+        ;
+
+        
+    
+    
+                marker_b7abf69895a2e1cedaacf9f0e25a87f6.setIcon(icon_b0c86bfa5dbbf9db87ea1a5996cddfbb);
+            
+    
+            var marker_a58983ec2e95cb5e991427697a31e544 = L.marker(
+                [-30.6338, -178.7672],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_eb08d2f691eac200700b8e67f2666cfd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ef72550f13e8e26c4e5757cbee1ff500 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7f102501d92135e756dd60e9ef74ba1a = $(`<div id="html_7f102501d92135e756dd60e9ef74ba1a" style="width: 100.0%; height: 100.0%;">Lugar: Kermadec Islands, New Zealand <br> Magnitud: 4.7</div>`)[0];
+                popup_ef72550f13e8e26c4e5757cbee1ff500.setContent(html_7f102501d92135e756dd60e9ef74ba1a);
+            
+        
+
+        marker_a58983ec2e95cb5e991427697a31e544.bindPopup(popup_ef72550f13e8e26c4e5757cbee1ff500)
+        ;
+
+        
+    
+    
+                marker_a58983ec2e95cb5e991427697a31e544.setIcon(icon_eb08d2f691eac200700b8e67f2666cfd);
+            
+    
+            var marker_e761c1bbf713dcd9dfa4e248768dcffa = L.marker(
+                [-9.2164, 123.7709],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_1284640a1e135c9e8b97d61f7fc42c84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f150f7b9a32c46bffa089fd12e80447d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0edf54cfec4c3f99261921102e29851d = $(`<div id="html_0edf54cfec4c3f99261921102e29851d" style="width: 100.0%; height: 100.0%;">Lugar: 42 km N of Naisano Dua, Indonesia <br> Magnitud: 4.5</div>`)[0];
+                popup_f150f7b9a32c46bffa089fd12e80447d.setContent(html_0edf54cfec4c3f99261921102e29851d);
+            
+        
+
+        marker_e761c1bbf713dcd9dfa4e248768dcffa.bindPopup(popup_f150f7b9a32c46bffa089fd12e80447d)
+        ;
+
+        
+    
+    
+                marker_e761c1bbf713dcd9dfa4e248768dcffa.setIcon(icon_1284640a1e135c9e8b97d61f7fc42c84);
+            
+    
+            var marker_b5882c7ade4aa1c40319ffc1bae3904a = L.marker(
+                [-56.9591, -67.2109],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_1ef9f23d6127ab4e680c2f859f49d8db = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_628b569692c161ee087b7f6210eb163a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e7ad32eb320895bd15cab7eb3f8290f = $(`<div id="html_3e7ad32eb320895bd15cab7eb3f8290f" style="width: 100.0%; height: 100.0%;">Lugar: 248 km SSE of Ushuaia, Argentina <br> Magnitud: 5.2</div>`)[0];
+                popup_628b569692c161ee087b7f6210eb163a.setContent(html_3e7ad32eb320895bd15cab7eb3f8290f);
+            
+        
+
+        marker_b5882c7ade4aa1c40319ffc1bae3904a.bindPopup(popup_628b569692c161ee087b7f6210eb163a)
+        ;
+
+        
+    
+    
+                marker_b5882c7ade4aa1c40319ffc1bae3904a.setIcon(icon_1ef9f23d6127ab4e680c2f859f49d8db);
+            
+    
+            var marker_d5c0a483cb910bf638fd8948e89bd00b = L.marker(
+                [-54.7948, -130.1497],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_92ec964bc4ad769c74ed10ed656cc894 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0ee22c6ec2b5469f7d7a20e1133dae70 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_323a55dfbf42b0543f4788afb577b7c6 = $(`<div id="html_323a55dfbf42b0543f4788afb577b7c6" style="width: 100.0%; height: 100.0%;">Lugar: Pacific-Antarctic Ridge <br> Magnitud: 5</div>`)[0];
+                popup_0ee22c6ec2b5469f7d7a20e1133dae70.setContent(html_323a55dfbf42b0543f4788afb577b7c6);
+            
+        
+
+        marker_d5c0a483cb910bf638fd8948e89bd00b.bindPopup(popup_0ee22c6ec2b5469f7d7a20e1133dae70)
+        ;
+
+        
+    
+    
+                marker_d5c0a483cb910bf638fd8948e89bd00b.setIcon(icon_92ec964bc4ad769c74ed10ed656cc894);
+            
+    
+            var marker_d1d14ee073df14f06ec319010445b265 = L.marker(
+                [-56.7812, -67.3921],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_df19bc0538b31d04f16c05349d2a5e1b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f4012d52bc4f4f198a52c6cea4214ea4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_65612dc08b09d374a85f822d9adc2b92 = $(`<div id="html_65612dc08b09d374a85f822d9adc2b92" style="width: 100.0%; height: 100.0%;">Lugar: 226 km SSE of Ushuaia, Argentina <br> Magnitud: 4.6</div>`)[0];
+                popup_f4012d52bc4f4f198a52c6cea4214ea4.setContent(html_65612dc08b09d374a85f822d9adc2b92);
+            
+        
+
+        marker_d1d14ee073df14f06ec319010445b265.bindPopup(popup_f4012d52bc4f4f198a52c6cea4214ea4)
+        ;
+
+        
+    
+    
+                marker_d1d14ee073df14f06ec319010445b265.setIcon(icon_df19bc0538b31d04f16c05349d2a5e1b);
+            
+    
+            var marker_6f2fb4885c0a557ba55cd6fbf99f8096 = L.marker(
+                [-21.064, -179.2534],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_1bad26e7be59d27710b3388f8f14281b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f98a5d56199598ed83e495c39c471738 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d5398f68962e6ddc895be8fe401db40 = $(`<div id="html_9d5398f68962e6ddc895be8fe401db40" style="width: 100.0%; height: 100.0%;">Lugar: Fiji region <br> Magnitud: 4.6</div>`)[0];
+                popup_f98a5d56199598ed83e495c39c471738.setContent(html_9d5398f68962e6ddc895be8fe401db40);
+            
+        
+
+        marker_6f2fb4885c0a557ba55cd6fbf99f8096.bindPopup(popup_f98a5d56199598ed83e495c39c471738)
+        ;
+
+        
+    
+    
+                marker_6f2fb4885c0a557ba55cd6fbf99f8096.setIcon(icon_1bad26e7be59d27710b3388f8f14281b);
+            
+    
+            var marker_b3be94f45261359ffd0d35c07b8b88df = L.marker(
+                [-17.3128, 66.2824],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_54a56a924971dbcc5e3adb4d4b9a1114 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4a64e2266db44465714ffc01ca3cbf89 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d633afbc9f32cdb4c62cbfaebf46c7d3 = $(`<div id="html_d633afbc9f32cdb4c62cbfaebf46c7d3" style="width: 100.0%; height: 100.0%;">Lugar: Mauritius - Reunion region <br> Magnitud: 4.9</div>`)[0];
+                popup_4a64e2266db44465714ffc01ca3cbf89.setContent(html_d633afbc9f32cdb4c62cbfaebf46c7d3);
+            
+        
+
+        marker_b3be94f45261359ffd0d35c07b8b88df.bindPopup(popup_4a64e2266db44465714ffc01ca3cbf89)
+        ;
+
+        
+    
+    
+                marker_b3be94f45261359ffd0d35c07b8b88df.setIcon(icon_54a56a924971dbcc5e3adb4d4b9a1114);
+            
+    
+            var marker_00e3d28636171d1c8dfb69828bd9541f = L.marker(
+                [0.7402, -26.0206],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_6fdcdbfffeb98191d2caee3e2d634f16 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_268e51939aa092ec457467cb0d85e9f6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_054149a3688dc698a8ff3c6f71da9ac7 = $(`<div id="html_054149a3688dc698a8ff3c6f71da9ac7" style="width: 100.0%; height: 100.0%;">Lugar: central Mid-Atlantic Ridge <br> Magnitud: 4.9</div>`)[0];
+                popup_268e51939aa092ec457467cb0d85e9f6.setContent(html_054149a3688dc698a8ff3c6f71da9ac7);
+            
+        
+
+        marker_00e3d28636171d1c8dfb69828bd9541f.bindPopup(popup_268e51939aa092ec457467cb0d85e9f6)
+        ;
+
+        
+    
+    
+                marker_00e3d28636171d1c8dfb69828bd9541f.setIcon(icon_6fdcdbfffeb98191d2caee3e2d634f16);
+            
+    
+            var marker_d32ba6eea87134145d5b16a39e4ff514 = L.marker(
+                [-3.7535, 144.8032],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_fabd6af4260eb19d38b565f667cdd1c4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_71f6c2bc27d3652e4d4eac0c2576cd00 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e13370937546c402bc746c81739d08ab = $(`<div id="html_e13370937546c402bc746c81739d08ab" style="width: 100.0%; height: 100.0%;">Lugar: 88 km ENE of Angoram, Papua New Guinea <br> Magnitud: 6.5</div>`)[0];
+                popup_71f6c2bc27d3652e4d4eac0c2576cd00.setContent(html_e13370937546c402bc746c81739d08ab);
+            
+        
+
+        marker_d32ba6eea87134145d5b16a39e4ff514.bindPopup(popup_71f6c2bc27d3652e4d4eac0c2576cd00)
+        ;
+
+        
+    
+    
+                marker_d32ba6eea87134145d5b16a39e4ff514.setIcon(icon_fabd6af4260eb19d38b565f667cdd1c4);
+            
+    
+            var marker_6eff4c7e1cec42802edef047e26cff81 = L.marker(
+                [-23.3039, -179.9541],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_ffe55986692e80f79d2a597dc37fd388 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8f95306619c42c0b85b7cd8d043a9008 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_36b5e4c4fcf956b878a78f98ff428340 = $(`<div id="html_36b5e4c4fcf956b878a78f98ff428340" style="width: 100.0%; height: 100.0%;">Lugar: south of the Fiji Islands <br> Magnitud: 4.7</div>`)[0];
+                popup_8f95306619c42c0b85b7cd8d043a9008.setContent(html_36b5e4c4fcf956b878a78f98ff428340);
+            
+        
+
+        marker_6eff4c7e1cec42802edef047e26cff81.bindPopup(popup_8f95306619c42c0b85b7cd8d043a9008)
+        ;
+
+        
+    
+    
+                marker_6eff4c7e1cec42802edef047e26cff81.setIcon(icon_ffe55986692e80f79d2a597dc37fd388);
+            
+    
+            var marker_92d1ce8b608fedde5c308b482536056f = L.marker(
+                [-18.1089, -69.5096],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_c17060ae0ac3c8c71088b7ee350fbc92 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d7d4034c4f2e2acf9889dc4cb2436faf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31986d20fc1697e72aa73ddec4a96de0 = $(`<div id="html_31986d20fc1697e72aa73ddec4a96de0" style="width: 100.0%; height: 100.0%;">Lugar: 60 km SE of Palca, Peru <br> Magnitud: 4.5</div>`)[0];
+                popup_d7d4034c4f2e2acf9889dc4cb2436faf.setContent(html_31986d20fc1697e72aa73ddec4a96de0);
+            
+        
+
+        marker_92d1ce8b608fedde5c308b482536056f.bindPopup(popup_d7d4034c4f2e2acf9889dc4cb2436faf)
+        ;
+
+        
+    
+    
+                marker_92d1ce8b608fedde5c308b482536056f.setIcon(icon_c17060ae0ac3c8c71088b7ee350fbc92);
+            
+    
+            var marker_64f8099b69365f51f7cb56125ef58950 = L.marker(
+                [35.3184, -36.0813],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_ccc0b6571b19e9170e99679f0fb90775 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7d75ab60daa736cd4483b5f7a7ad282f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b4139e66107cebe37bf8678608220e9 = $(`<div id="html_4b4139e66107cebe37bf8678608220e9" style="width: 100.0%; height: 100.0%;">Lugar: northern Mid-Atlantic Ridge <br> Magnitud: 5.6</div>`)[0];
+                popup_7d75ab60daa736cd4483b5f7a7ad282f.setContent(html_4b4139e66107cebe37bf8678608220e9);
+            
+        
+
+        marker_64f8099b69365f51f7cb56125ef58950.bindPopup(popup_7d75ab60daa736cd4483b5f7a7ad282f)
+        ;
+
+        
+    
+    
+                marker_64f8099b69365f51f7cb56125ef58950.setIcon(icon_ccc0b6571b19e9170e99679f0fb90775);
+            
+    
+            var marker_0d8706548c3ab249904a4d6f9758fc94 = L.marker(
+                [-31.1409, -178.4542],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_4fe6211be394932dbd4b024cae900301 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5996aae0cb249ae2fddbb3f6963f1257 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_47f713c5709580947f0b3b3f2c10c7f7 = $(`<div id="html_47f713c5709580947f0b3b3f2c10c7f7" style="width: 100.0%; height: 100.0%;">Lugar: Kermadec Islands region <br> Magnitud: 5.1</div>`)[0];
+                popup_5996aae0cb249ae2fddbb3f6963f1257.setContent(html_47f713c5709580947f0b3b3f2c10c7f7);
+            
+        
+
+        marker_0d8706548c3ab249904a4d6f9758fc94.bindPopup(popup_5996aae0cb249ae2fddbb3f6963f1257)
+        ;
+
+        
+    
+    
+                marker_0d8706548c3ab249904a4d6f9758fc94.setIcon(icon_4fe6211be394932dbd4b024cae900301);
+            
+    
+            var marker_28017efdc39bb28c28ea9a194fa4ba89 = L.marker(
+                [-23.9821, -66.9146],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_b361edd8fd21e1179db34c2497ed706b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_04609cc2f30e5c80a55241f68e21bad6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aafa4ff4e0aeb671aba41a99f43d5b5f = $(`<div id="html_aafa4ff4e0aeb671aba41a99f43d5b5f" style="width: 100.0%; height: 100.0%;">Lugar: 65 km WNW of San Antonio de los Cobres, Argentina <br> Magnitud: 4.6</div>`)[0];
+                popup_04609cc2f30e5c80a55241f68e21bad6.setContent(html_aafa4ff4e0aeb671aba41a99f43d5b5f);
+            
+        
+
+        marker_28017efdc39bb28c28ea9a194fa4ba89.bindPopup(popup_04609cc2f30e5c80a55241f68e21bad6)
+        ;
+
+        
+    
+    
+                marker_28017efdc39bb28c28ea9a194fa4ba89.setIcon(icon_b361edd8fd21e1179db34c2497ed706b);
+            
+    
+            var marker_d5bf1cc5d689a77f5a5d1793d9c37c9e = L.marker(
+                [-11.0263, 111.1469],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_59bb1df47bacad5745fda8b97321f667 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_44c2842437080892b4196636bd035c54 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5586b3b44788550d3fd6c3867f2118e2 = $(`<div id="html_5586b3b44788550d3fd6c3867f2118e2" style="width: 100.0%; height: 100.0%;">Lugar: south of Java, Indonesia <br> Magnitud: 4.8</div>`)[0];
+                popup_44c2842437080892b4196636bd035c54.setContent(html_5586b3b44788550d3fd6c3867f2118e2);
+            
+        
+
+        marker_d5bf1cc5d689a77f5a5d1793d9c37c9e.bindPopup(popup_44c2842437080892b4196636bd035c54)
+        ;
+
+        
+    
+    
+                marker_d5bf1cc5d689a77f5a5d1793d9c37c9e.setIcon(icon_59bb1df47bacad5745fda8b97321f667);
+            
+    
+            var marker_e60f769904ecb675f525c2d9dfbd6a3d = L.marker(
+                [-23.9058, -179.4045],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_87091dba46f23ecef10db9becb8513a7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1070958fcf2420efb9f5880b0e69803c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_586aa0dac150f4cc2c2174112114a50f = $(`<div id="html_586aa0dac150f4cc2c2174112114a50f" style="width: 100.0%; height: 100.0%;">Lugar: south of the Fiji Islands <br> Magnitud: 4.5</div>`)[0];
+                popup_1070958fcf2420efb9f5880b0e69803c.setContent(html_586aa0dac150f4cc2c2174112114a50f);
+            
+        
+
+        marker_e60f769904ecb675f525c2d9dfbd6a3d.bindPopup(popup_1070958fcf2420efb9f5880b0e69803c)
+        ;
+
+        
+    
+    
+                marker_e60f769904ecb675f525c2d9dfbd6a3d.setIcon(icon_87091dba46f23ecef10db9becb8513a7);
+            
+    
+            var marker_2a9302b4a1a757e887ed2666282267f3 = L.marker(
+                [41.8231, 88.1839],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_004f34ac9824ab3754f8ef4fe70b042d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a9bf20a3bad73a8b714ca8ab7d71a56d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d4cdc4ee84d426aac95fe5a87131863c = $(`<div id="html_d4cdc4ee84d426aac95fe5a87131863c" style="width: 100.0%; height: 100.0%;">Lugar: 142 km E of Sishilichengzi, China <br> Magnitud: 4.8</div>`)[0];
+                popup_a9bf20a3bad73a8b714ca8ab7d71a56d.setContent(html_d4cdc4ee84d426aac95fe5a87131863c);
+            
+        
+
+        marker_2a9302b4a1a757e887ed2666282267f3.bindPopup(popup_a9bf20a3bad73a8b714ca8ab7d71a56d)
+        ;
+
+        
+    
+    
+                marker_2a9302b4a1a757e887ed2666282267f3.setIcon(icon_004f34ac9824ab3754f8ef4fe70b042d);
+            
+    
+            var marker_a8277ae8571c922964d83b64ee947313 = L.marker(
+                [8.8077, 126.6228],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_7312c3276f47ad64dc714912c39385ce = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b3ca7ea65614e6816de2db3dd5d8da17 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_46cac8ce3ab25626fc57bdb77a9276f4 = $(`<div id="html_46cac8ce3ab25626fc57bdb77a9276f4" style="width: 100.0%; height: 100.0%;">Lugar: 35 km ESE of Aras-asan, Philippines <br> Magnitud: 4.5</div>`)[0];
+                popup_b3ca7ea65614e6816de2db3dd5d8da17.setContent(html_46cac8ce3ab25626fc57bdb77a9276f4);
+            
+        
+
+        marker_a8277ae8571c922964d83b64ee947313.bindPopup(popup_b3ca7ea65614e6816de2db3dd5d8da17)
+        ;
+
+        
+    
+    
+                marker_a8277ae8571c922964d83b64ee947313.setIcon(icon_7312c3276f47ad64dc714912c39385ce);
+            
+    
+            var marker_1fa16f52049161bb5009fa5808b5a132 = L.marker(
+                [-24.6147, -174.9693],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_69c6f4c9a057d590cec64ee398373fce = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9871b1f9ac2d24433618cacdfb5d1add = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_baaea1781059befe137348a286c48ef0 = $(`<div id="html_baaea1781059befe137348a286c48ef0" style="width: 100.0%; height: 100.0%;">Lugar: south of Tonga <br> Magnitud: 5.1</div>`)[0];
+                popup_9871b1f9ac2d24433618cacdfb5d1add.setContent(html_baaea1781059befe137348a286c48ef0);
+            
+        
+
+        marker_1fa16f52049161bb5009fa5808b5a132.bindPopup(popup_9871b1f9ac2d24433618cacdfb5d1add)
+        ;
+
+        
+    
+    
+                marker_1fa16f52049161bb5009fa5808b5a132.setIcon(icon_69c6f4c9a057d590cec64ee398373fce);
+            
+    
+            var marker_8b5555e113c610c444b64b177be79387 = L.marker(
+                [-7.1508, -13.0616],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_58f07b5b38cc188c7c37122b72e06378 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b58dbaea8a0bb0256545548ce18d09d7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_608ab1f101c56fd43988a5edc1bdb5f9 = $(`<div id="html_608ab1f101c56fd43988a5edc1bdb5f9" style="width: 100.0%; height: 100.0%;">Lugar: 172 km ENE of Georgetown, Saint Helena <br> Magnitud: 5</div>`)[0];
+                popup_b58dbaea8a0bb0256545548ce18d09d7.setContent(html_608ab1f101c56fd43988a5edc1bdb5f9);
+            
+        
+
+        marker_8b5555e113c610c444b64b177be79387.bindPopup(popup_b58dbaea8a0bb0256545548ce18d09d7)
+        ;
+
+        
+    
+    
+                marker_8b5555e113c610c444b64b177be79387.setIcon(icon_58f07b5b38cc188c7c37122b72e06378);
+            
+    
+            var marker_a4b46b26af08b10dc03c83918c548cea = L.marker(
+                [-18.0225, -69.9229],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_edf3e01d29550dd4190381dc3996de72 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_00bd196d5a6536b8c0f0c28883adeacd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e44fdbb612cfa7a10b8f65b7eee18ecb = $(`<div id="html_e44fdbb612cfa7a10b8f65b7eee18ecb" style="width: 100.0%; height: 100.0%;">Lugar: 27 km S of Palca, Peru <br> Magnitud: 4.6</div>`)[0];
+                popup_00bd196d5a6536b8c0f0c28883adeacd.setContent(html_e44fdbb612cfa7a10b8f65b7eee18ecb);
+            
+        
+
+        marker_a4b46b26af08b10dc03c83918c548cea.bindPopup(popup_00bd196d5a6536b8c0f0c28883adeacd)
+        ;
+
+        
+    
+    
+                marker_a4b46b26af08b10dc03c83918c548cea.setIcon(icon_edf3e01d29550dd4190381dc3996de72);
+            
+    
+            var marker_e48251ce0ee8c2c9654deb7dfa6a6216 = L.marker(
+                [-35.7303, -102.9849],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_611e7c9a77f7775336a50a786bfe3dcd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_591bdf302484aa6bd281e84a83e3e525 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_abe77bbc19506bd971da94f74bc76f42 = $(`<div id="html_abe77bbc19506bd971da94f74bc76f42" style="width: 100.0%; height: 100.0%;">Lugar: southeast of Easter Island <br> Magnitud: 5.4</div>`)[0];
+                popup_591bdf302484aa6bd281e84a83e3e525.setContent(html_abe77bbc19506bd971da94f74bc76f42);
+            
+        
+
+        marker_e48251ce0ee8c2c9654deb7dfa6a6216.bindPopup(popup_591bdf302484aa6bd281e84a83e3e525)
+        ;
+
+        
+    
+    
+                marker_e48251ce0ee8c2c9654deb7dfa6a6216.setIcon(icon_611e7c9a77f7775336a50a786bfe3dcd);
+            
+    
+            var marker_53b97d55a8dbf314daf7c78b9831464a = L.marker(
+                [1.1557, 97.1522],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_6fbec7a7b21fa4eba6a86bffb0b7b1c2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3d493c1231412a63760fb9b01d61d0d1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad8f4e0d849d335384ccf5722ebe81b3 = $(`<div id="html_ad8f4e0d849d335384ccf5722ebe81b3" style="width: 100.0%; height: 100.0%;">Lugar: 53 km WSW of Gunungsitoli, Indonesia <br> Magnitud: 4.7</div>`)[0];
+                popup_3d493c1231412a63760fb9b01d61d0d1.setContent(html_ad8f4e0d849d335384ccf5722ebe81b3);
+            
+        
+
+        marker_53b97d55a8dbf314daf7c78b9831464a.bindPopup(popup_3d493c1231412a63760fb9b01d61d0d1)
+        ;
+
+        
+    
+    
+                marker_53b97d55a8dbf314daf7c78b9831464a.setIcon(icon_6fbec7a7b21fa4eba6a86bffb0b7b1c2);
+            
+    
+            var marker_b1878b66d4d36f4e95253bb6041bdfba = L.marker(
+                [1.0269, 97.1362],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_4f5cdc2d03be3277b416f12914da25f2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dbc7038ed90ac93aa5e38c982bee69d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97c4ba6b352d206fadcd27f7ee42ae8c = $(`<div id="html_97c4ba6b352d206fadcd27f7ee42ae8c" style="width: 100.0%; height: 100.0%;">Lugar: 60 km WSW of Gunungsitoli, Indonesia <br> Magnitud: 4.7</div>`)[0];
+                popup_dbc7038ed90ac93aa5e38c982bee69d8.setContent(html_97c4ba6b352d206fadcd27f7ee42ae8c);
+            
+        
+
+        marker_b1878b66d4d36f4e95253bb6041bdfba.bindPopup(popup_dbc7038ed90ac93aa5e38c982bee69d8)
+        ;
+
+        
+    
+    
+                marker_b1878b66d4d36f4e95253bb6041bdfba.setIcon(icon_4f5cdc2d03be3277b416f12914da25f2);
+            
+    
+            var marker_c4d5e56b3391c1c1312fd1c5bf1d9cd0 = L.marker(
+                [-30.1691, -177.2789],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_bede7144df404d2899d607650437b700 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b64faa311242403ff99386e79338757c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d2b2a655923c5cbe30342c20ca9b071e = $(`<div id="html_d2b2a655923c5cbe30342c20ca9b071e" style="width: 100.0%; height: 100.0%;">Lugar: Kermadec Islands, New Zealand <br> Magnitud: 5.3</div>`)[0];
+                popup_b64faa311242403ff99386e79338757c.setContent(html_d2b2a655923c5cbe30342c20ca9b071e);
+            
+        
+
+        marker_c4d5e56b3391c1c1312fd1c5bf1d9cd0.bindPopup(popup_b64faa311242403ff99386e79338757c)
+        ;
+
+        
+    
+    
+                marker_c4d5e56b3391c1c1312fd1c5bf1d9cd0.setIcon(icon_bede7144df404d2899d607650437b700);
+            
+    
+            var marker_5f96d1809731c836fced9d8e1de3aace = L.marker(
+                [7.467, 125.7568],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_49918673001b951c4963428022b8ba02 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6cd22dd999c1c828d2caf510372208e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7bdfcaf4e222e6046263092886a7f777 = $(`<div id="html_7bdfcaf4e222e6046263092886a7f777" style="width: 100.0%; height: 100.0%;">Lugar: 1 km SSE of Pagsabangan, Philippines <br> Magnitud: 4.9</div>`)[0];
+                popup_6cd22dd999c1c828d2caf510372208e1.setContent(html_7bdfcaf4e222e6046263092886a7f777);
+            
+        
+
+        marker_5f96d1809731c836fced9d8e1de3aace.bindPopup(popup_6cd22dd999c1c828d2caf510372208e1)
+        ;
+
+        
+    
+    
+                marker_5f96d1809731c836fced9d8e1de3aace.setIcon(icon_49918673001b951c4963428022b8ba02);
+            
+    
+            var marker_d7fc3dd05eea6abf96693db28b91e8cd = L.marker(
+                [37.2086, 141.4316],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_a741e8b8f0169791d488338457ae87b8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_262b90e6856f71fc2ba67eeeec6d944d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52dcc5d1e699b50e872df4b05126496c = $(`<div id="html_52dcc5d1e699b50e872df4b05126496c" style="width: 100.0%; height: 100.0%;">Lugar: 39 km ESE of Tomioka, Japan <br> Magnitud: 4.6</div>`)[0];
+                popup_262b90e6856f71fc2ba67eeeec6d944d.setContent(html_52dcc5d1e699b50e872df4b05126496c);
+            
+        
+
+        marker_d7fc3dd05eea6abf96693db28b91e8cd.bindPopup(popup_262b90e6856f71fc2ba67eeeec6d944d)
+        ;
+
+        
+    
+    
+                marker_d7fc3dd05eea6abf96693db28b91e8cd.setIcon(icon_a741e8b8f0169791d488338457ae87b8);
+            
+    
+            var marker_63f95e67d7ae601f97056b4e7dbcf3f5 = L.marker(
+                [-7.7179, 130.0664],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_06d2f3aaaf72013ca32a78a17d896f90 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3dc19704036b8be83039070664823d4d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e1e6cad9f1f89219b16cba185a497e4e = $(`<div id="html_e1e6cad9f1f89219b16cba185a497e4e" style="width: 100.0%; height: 100.0%;">Lugar: Pulau Pulau Tanimbar, Indonesia <br> Magnitud: 4.5</div>`)[0];
+                popup_3dc19704036b8be83039070664823d4d.setContent(html_e1e6cad9f1f89219b16cba185a497e4e);
+            
+        
+
+        marker_63f95e67d7ae601f97056b4e7dbcf3f5.bindPopup(popup_3dc19704036b8be83039070664823d4d)
+        ;
+
+        
+    
+    
+                marker_63f95e67d7ae601f97056b4e7dbcf3f5.setIcon(icon_06d2f3aaaf72013ca32a78a17d896f90);
+            
+    
+            var marker_9d5d43711ca2e24de703ddb380f194c4 = L.marker(
+                [38.7221, 23.5906],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_90a3229285450792d7902dfb57305159 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5ff9c85b642e568bc06d60e4b7162889 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_75eafee3d01c40213a66090d7c7f9921 = $(`<div id="html_75eafee3d01c40213a66090d7c7f9921" style="width: 100.0%; height: 100.0%;">Lugar: 8 km E of Prokópi, Greece <br> Magnitud: 4.5</div>`)[0];
+                popup_5ff9c85b642e568bc06d60e4b7162889.setContent(html_75eafee3d01c40213a66090d7c7f9921);
+            
+        
+
+        marker_9d5d43711ca2e24de703ddb380f194c4.bindPopup(popup_5ff9c85b642e568bc06d60e4b7162889)
+        ;
+
+        
+    
+    
+                marker_9d5d43711ca2e24de703ddb380f194c4.setIcon(icon_90a3229285450792d7902dfb57305159);
+            
+    
+            var marker_ac9bae7b1cf6794a2e904edb47b1b2e8 = L.marker(
+                [-14.0896, 167.3017],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_332b1734697ee3b76e34ac54757d24df = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6b7755eeb4d772530b87eb1b44369108 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eefe6c5aaa2eb036445986006e1fe3fb = $(`<div id="html_eefe6c5aaa2eb036445986006e1fe3fb" style="width: 100.0%; height: 100.0%;">Lugar: 35 km SW of Sola, Vanuatu <br> Magnitud: 4.7</div>`)[0];
+                popup_6b7755eeb4d772530b87eb1b44369108.setContent(html_eefe6c5aaa2eb036445986006e1fe3fb);
+            
+        
+
+        marker_ac9bae7b1cf6794a2e904edb47b1b2e8.bindPopup(popup_6b7755eeb4d772530b87eb1b44369108)
+        ;
+
+        
+    
+    
+                marker_ac9bae7b1cf6794a2e904edb47b1b2e8.setIcon(icon_332b1734697ee3b76e34ac54757d24df);
+            
+    
+            var marker_5500f5e7248fe7fd140712dd997b98c9 = L.marker(
+                [19.0069, 93.3524],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_327abd63ec2dc06f5958a71bd6d493d7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d6ad5d7b8f9bd0b95e1ee36be0beb392 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4f0dd0770c45b335b71415077ca3687e = $(`<div id="html_4f0dd0770c45b335b71415077ca3687e" style="width: 100.0%; height: 100.0%;">Lugar: 134 km SSE of Sittwe, Burma (Myanmar) <br> Magnitud: 5.1</div>`)[0];
+                popup_d6ad5d7b8f9bd0b95e1ee36be0beb392.setContent(html_4f0dd0770c45b335b71415077ca3687e);
+            
+        
+
+        marker_5500f5e7248fe7fd140712dd997b98c9.bindPopup(popup_d6ad5d7b8f9bd0b95e1ee36be0beb392)
+        ;
+
+        
+    
+    
+                marker_5500f5e7248fe7fd140712dd997b98c9.setIcon(icon_327abd63ec2dc06f5958a71bd6d493d7);
+            
+    
+            var marker_0e2a65a557e306f176f805c6e630c530 = L.marker(
+                [25.4292, 141.3711],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_63c2aa3887a6dde424da79bcf592c233 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d0d29d822a82c08ef99eafe52014b37a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fe55698a8b9a854cb2f557dcbac5cefd = $(`<div id="html_fe55698a8b9a854cb2f557dcbac5cefd" style="width: 100.0%; height: 100.0%;">Lugar: Volcano Islands, Japan region <br> Magnitud: 4.7</div>`)[0];
+                popup_d0d29d822a82c08ef99eafe52014b37a.setContent(html_fe55698a8b9a854cb2f557dcbac5cefd);
+            
+        
+
+        marker_0e2a65a557e306f176f805c6e630c530.bindPopup(popup_d0d29d822a82c08ef99eafe52014b37a)
+        ;
+
+        
+    
+    
+                marker_0e2a65a557e306f176f805c6e630c530.setIcon(icon_63c2aa3887a6dde424da79bcf592c233);
+            
+    
+            var marker_498281e8cd624f5e4ca57cdd8193bd8c = L.marker(
+                [33.6762, 90.7353],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_d2c0cc98aa3b1f6c96f6dc6f2165dca9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0ccdf8f3f71e23273a4ce412b08d05ca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_55a1453be7ab20740a8f121387ab8b87 = $(`<div id="html_55a1453be7ab20740a8f121387ab8b87" style="width: 100.0%; height: 100.0%;">Lugar: 273 km NNW of Nagqu, China <br> Magnitud: 4.5</div>`)[0];
+                popup_0ccdf8f3f71e23273a4ce412b08d05ca.setContent(html_55a1453be7ab20740a8f121387ab8b87);
+            
+        
+
+        marker_498281e8cd624f5e4ca57cdd8193bd8c.bindPopup(popup_0ccdf8f3f71e23273a4ce412b08d05ca)
+        ;
+
+        
+    
+    
+                marker_498281e8cd624f5e4ca57cdd8193bd8c.setIcon(icon_d2c0cc98aa3b1f6c96f6dc6f2165dca9);
+            
+    
+            var marker_0a82c03a61841beaf8ed9bf1e4471d7f = L.marker(
+                [-6.2117, 147.6192],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_15138175b85ca6c77348ddedc8b70587 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_796c5d95e1e61cc1456baccb21ab70d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1027f59a8905c8514b047e06c48fbd3a = $(`<div id="html_1027f59a8905c8514b047e06c48fbd3a" style="width: 100.0%; height: 100.0%;">Lugar: 45 km NNW of Finschhafen, Papua New Guinea <br> Magnitud: 4.6</div>`)[0];
+                popup_796c5d95e1e61cc1456baccb21ab70d4.setContent(html_1027f59a8905c8514b047e06c48fbd3a);
+            
+        
+
+        marker_0a82c03a61841beaf8ed9bf1e4471d7f.bindPopup(popup_796c5d95e1e61cc1456baccb21ab70d4)
+        ;
+
+        
+    
+    
+                marker_0a82c03a61841beaf8ed9bf1e4471d7f.setIcon(icon_15138175b85ca6c77348ddedc8b70587);
+            
+    
+            var marker_ffbbc093e08df201652cd36f03343658 = L.marker(
+                [58.0797, -149.2233],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_59df211dfd8ddead9c096af6f8ce54c6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f5d0744defce74a9c971e1cb33f5d8cd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6894ef4c5884f0c8845c9a53dc410437 = $(`<div id="html_6894ef4c5884f0c8845c9a53dc410437" style="width: 100.0%; height: 100.0%;">Lugar: 189 km ENE of Chiniak, Alaska <br> Magnitud: 4.5</div>`)[0];
+                popup_f5d0744defce74a9c971e1cb33f5d8cd.setContent(html_6894ef4c5884f0c8845c9a53dc410437);
+            
+        
+
+        marker_ffbbc093e08df201652cd36f03343658.bindPopup(popup_f5d0744defce74a9c971e1cb33f5d8cd)
+        ;
+
+        
+    
+    
+                marker_ffbbc093e08df201652cd36f03343658.setIcon(icon_59df211dfd8ddead9c096af6f8ce54c6);
+            
+    
+            var marker_f2b3155a871ea8064d0d9bea2713edf1 = L.marker(
+                [-17.5835, -174.506],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_d588d141b1d7136e59dbe81e5f50ff63 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d149ccd24af1ca38781049c6985ac96f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac99230f310d78e2203ca2b680e15e52 = $(`<div id="html_ac99230f310d78e2203ca2b680e15e52" style="width: 100.0%; height: 100.0%;">Lugar: 130 km NNW of Neiafu, Tonga <br> Magnitud: 4.9</div>`)[0];
+                popup_d149ccd24af1ca38781049c6985ac96f.setContent(html_ac99230f310d78e2203ca2b680e15e52);
+            
+        
+
+        marker_f2b3155a871ea8064d0d9bea2713edf1.bindPopup(popup_d149ccd24af1ca38781049c6985ac96f)
+        ;
+
+        
+    
+    
+                marker_f2b3155a871ea8064d0d9bea2713edf1.setIcon(icon_d588d141b1d7136e59dbe81e5f50ff63);
+            
+    
+            var marker_a26c4fc477c7422b1ef52000d04d6c85 = L.marker(
+                [56.1443, 117.2397],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_9aff3e31927844bc68cf6aafa4fa4c84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_184db9039ae7ebdbb7c8a640a566cec7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_65b5d6c1385b76ad1209268530acf730 = $(`<div id="html_65b5d6c1385b76ad1209268530acf730" style="width: 100.0%; height: 100.0%;">Lugar: 74 km ESE of Kuanda, Russia <br> Magnitud: 4.7</div>`)[0];
+                popup_184db9039ae7ebdbb7c8a640a566cec7.setContent(html_65b5d6c1385b76ad1209268530acf730);
+            
+        
+
+        marker_a26c4fc477c7422b1ef52000d04d6c85.bindPopup(popup_184db9039ae7ebdbb7c8a640a566cec7)
+        ;
+
+        
+    
+    
+                marker_a26c4fc477c7422b1ef52000d04d6c85.setIcon(icon_9aff3e31927844bc68cf6aafa4fa4c84);
+            
+    
+            var marker_2382bd10ee1eb4a43b70e5eedbef6df6 = L.marker(
+                [-10.0783, 116.13],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_64726d6b478f2dd3c58cec50d27e9aab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_20eaca2ef2906fea53a35bac9a018500 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f7cd5b32c514cf66d3a028e7edbae6e1 = $(`<div id="html_f7cd5b32c514cf66d3a028e7edbae6e1" style="width: 100.0%; height: 100.0%;">Lugar: 149 km S of Lembar, Indonesia <br> Magnitud: 4.9</div>`)[0];
+                popup_20eaca2ef2906fea53a35bac9a018500.setContent(html_f7cd5b32c514cf66d3a028e7edbae6e1);
+            
+        
+
+        marker_2382bd10ee1eb4a43b70e5eedbef6df6.bindPopup(popup_20eaca2ef2906fea53a35bac9a018500)
+        ;
+
+        
+    
+    
+                marker_2382bd10ee1eb4a43b70e5eedbef6df6.setIcon(icon_64726d6b478f2dd3c58cec50d27e9aab);
+            
+    
+            var marker_1565e68b772070872e295350ba20915c = L.marker(
+                [-11.2879, 118.3023],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_89187e4b81cf631ae419e7a21e1894b9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b5023c182d57af8a5f0ed4feaebe2f1a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_84584a93f71b72427474e577bca6cd63 = $(`<div id="html_84584a93f71b72427474e577bca6cd63" style="width: 100.0%; height: 100.0%;">Lugar: 229 km SSW of Tambolaka, Indonesia <br> Magnitud: 4.9</div>`)[0];
+                popup_b5023c182d57af8a5f0ed4feaebe2f1a.setContent(html_84584a93f71b72427474e577bca6cd63);
+            
+        
+
+        marker_1565e68b772070872e295350ba20915c.bindPopup(popup_b5023c182d57af8a5f0ed4feaebe2f1a)
+        ;
+
+        
+    
+    
+                marker_1565e68b772070872e295350ba20915c.setIcon(icon_89187e4b81cf631ae419e7a21e1894b9);
+            
+    
+            var marker_2a899bbfdf85db5b6f929898caab8e09 = L.marker(
+                [8.6389, 123.0886],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_2926e23463518327ca46dfc480f39088 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bfed2e474a0c98bc4c1979e4b34d105a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_22ab35a4a47329448feb5c227472b52c = $(`<div id="html_22ab35a4a47329448feb5c227472b52c" style="width: 100.0%; height: 100.0%;">Lugar: 11 km N of Manukan, Philippines <br> Magnitud: 4.8</div>`)[0];
+                popup_bfed2e474a0c98bc4c1979e4b34d105a.setContent(html_22ab35a4a47329448feb5c227472b52c);
+            
+        
+
+        marker_2a899bbfdf85db5b6f929898caab8e09.bindPopup(popup_bfed2e474a0c98bc4c1979e4b34d105a)
+        ;
+
+        
+    
+    
+                marker_2a899bbfdf85db5b6f929898caab8e09.setIcon(icon_2926e23463518327ca46dfc480f39088);
+            
+    
+            var marker_5c690bfe5780327a0795b9da389f5309 = L.marker(
+                [-53.0303, -47.2618],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_0b45ed7e6224cb6764cf8bd2371f76e0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6a91ee45dccd0a4cc4bd00f3599cfabe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c1d7e14f7a5cd39cc999cc407ff8bf4c = $(`<div id="html_c1d7e14f7a5cd39cc999cc407ff8bf4c" style="width: 100.0%; height: 100.0%;">Lugar: South Atlantic Ocean <br> Magnitud: 4.9</div>`)[0];
+                popup_6a91ee45dccd0a4cc4bd00f3599cfabe.setContent(html_c1d7e14f7a5cd39cc999cc407ff8bf4c);
+            
+        
+
+        marker_5c690bfe5780327a0795b9da389f5309.bindPopup(popup_6a91ee45dccd0a4cc4bd00f3599cfabe)
+        ;
+
+        
+    
+    
+                marker_5c690bfe5780327a0795b9da389f5309.setIcon(icon_0b45ed7e6224cb6764cf8bd2371f76e0);
+            
+    
+            var marker_2511587bdf7d0464b0300e1f565bae97 = L.marker(
+                [43.0115, 146.467],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_96f6435cc33a03e2e46998f414b9547c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f7d82d15f266c83df63029291726e328 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_df6937dd63e89f03d51bb2e025312a0b = $(`<div id="html_df6937dd63e89f03d51bb2e025312a0b" style="width: 100.0%; height: 100.0%;">Lugar: 80 km ESE of Nemuro, Japan <br> Magnitud: 4.7</div>`)[0];
+                popup_f7d82d15f266c83df63029291726e328.setContent(html_df6937dd63e89f03d51bb2e025312a0b);
+            
+        
+
+        marker_2511587bdf7d0464b0300e1f565bae97.bindPopup(popup_f7d82d15f266c83df63029291726e328)
+        ;
+
+        
+    
+    
+                marker_2511587bdf7d0464b0300e1f565bae97.setIcon(icon_96f6435cc33a03e2e46998f414b9547c);
+            
+    
+            var marker_60888114c49d5818fbdfea5c4be3ce6b = L.marker(
+                [9.0947, -81.4825],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_8586dec462ac31eae5ba7ce7262d840b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5e298a68a9746e7420f05c1fdac349ca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db17e0b62f18ee24ed035da8a6c5413e = $(`<div id="html_db17e0b62f18ee24ed035da8a6c5413e" style="width: 100.0%; height: 100.0%;">Lugar: 38 km E of Tobobe, Panama <br> Magnitud: 4.5</div>`)[0];
+                popup_5e298a68a9746e7420f05c1fdac349ca.setContent(html_db17e0b62f18ee24ed035da8a6c5413e);
+            
+        
+
+        marker_60888114c49d5818fbdfea5c4be3ce6b.bindPopup(popup_5e298a68a9746e7420f05c1fdac349ca)
+        ;
+
+        
+    
+    
+                marker_60888114c49d5818fbdfea5c4be3ce6b.setIcon(icon_8586dec462ac31eae5ba7ce7262d840b);
+            
+    
+            var marker_f9c555b2a84c6c537ba0ce3e2e0da8e9 = L.marker(
+                [2.5791, 96.0257],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_43d7358d95e849fbd3ed84675a1addf3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1d3b44dbd9a342a134c3ae1e0f5f9cff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e15531267ad4119a3c4d6f69f1f672d2 = $(`<div id="html_e15531267ad4119a3c4d6f69f1f672d2" style="width: 100.0%; height: 100.0%;">Lugar: 40 km WNW of Sinabang, Indonesia <br> Magnitud: 4.9</div>`)[0];
+                popup_1d3b44dbd9a342a134c3ae1e0f5f9cff.setContent(html_e15531267ad4119a3c4d6f69f1f672d2);
+            
+        
+
+        marker_f9c555b2a84c6c537ba0ce3e2e0da8e9.bindPopup(popup_1d3b44dbd9a342a134c3ae1e0f5f9cff)
+        ;
+
+        
+    
+    
+                marker_f9c555b2a84c6c537ba0ce3e2e0da8e9.setIcon(icon_43d7358d95e849fbd3ed84675a1addf3);
+            
+    
+            var marker_d715ecca980217e0552318c594819b9a = L.marker(
+                [-17.5867, -174.3942],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_034682023170eadff1095df0f12deb0b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_45e25ffa87f221a3b7d4659812e9457b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8491b227a58195634d8366a95568daa3 = $(`<div id="html_8491b227a58195634d8366a95568daa3" style="width: 100.0%; height: 100.0%;">Lugar: 125 km NNW of Neiafu, Tonga <br> Magnitud: 4.7</div>`)[0];
+                popup_45e25ffa87f221a3b7d4659812e9457b.setContent(html_8491b227a58195634d8366a95568daa3);
+            
+        
+
+        marker_d715ecca980217e0552318c594819b9a.bindPopup(popup_45e25ffa87f221a3b7d4659812e9457b)
+        ;
+
+        
+    
+    
+                marker_d715ecca980217e0552318c594819b9a.setIcon(icon_034682023170eadff1095df0f12deb0b);
+            
+    
+            var marker_4639b5f55e22c3fc400cee758215609a = L.marker(
+                [-59.2601, -26.1133],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_77a368e6244c7d08693dc9c17e9f7299 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ca79e4e8e508024e9677c00fe99e5410 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_baab705477532b7db567e614f65f8792 = $(`<div id="html_baab705477532b7db567e614f65f8792" style="width: 100.0%; height: 100.0%;">Lugar: South Sandwich Islands region <br> Magnitud: 4.9</div>`)[0];
+                popup_ca79e4e8e508024e9677c00fe99e5410.setContent(html_baab705477532b7db567e614f65f8792);
+            
+        
+
+        marker_4639b5f55e22c3fc400cee758215609a.bindPopup(popup_ca79e4e8e508024e9677c00fe99e5410)
+        ;
+
+        
+    
+    
+                marker_4639b5f55e22c3fc400cee758215609a.setIcon(icon_77a368e6244c7d08693dc9c17e9f7299);
+            
+    
+            var marker_c33c40f6701ae05e308d79c90af0d3a0 = L.marker(
+                [21.3995, 96.0381],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_5e56394958618d82b85f40e09ca82a76 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_469850a8aa75f3b2888aed1e0c5298a6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7e4b046588ad115090b37cb762e4f58e = $(`<div id="html_7e4b046588ad115090b37cb762e4f58e" style="width: 100.0%; height: 100.0%;">Lugar: 24 km SSW of Kyaukse, Burma (Myanmar) <br> Magnitud: 5.1</div>`)[0];
+                popup_469850a8aa75f3b2888aed1e0c5298a6.setContent(html_7e4b046588ad115090b37cb762e4f58e);
+            
+        
+
+        marker_c33c40f6701ae05e308d79c90af0d3a0.bindPopup(popup_469850a8aa75f3b2888aed1e0c5298a6)
+        ;
+
+        
+    
+    
+                marker_c33c40f6701ae05e308d79c90af0d3a0.setIcon(icon_5e56394958618d82b85f40e09ca82a76);
+            
+    
+            var marker_666be456ef04b2a1e9b482e9db30c94e = L.marker(
+                [54.1937, -159.868],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_3f153f1c7a64f4d82af2747a847940b2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ddcaebd90b22531fc11252aac7865445 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_083bd58e36420a064f5fc9de1cd46edf = $(`<div id="html_083bd58e36420a064f5fc9de1cd46edf" style="width: 100.0%; height: 100.0%;">Lugar: 133 km SSE of Sand Point, Alaska <br> Magnitud: 4.9</div>`)[0];
+                popup_ddcaebd90b22531fc11252aac7865445.setContent(html_083bd58e36420a064f5fc9de1cd46edf);
+            
+        
+
+        marker_666be456ef04b2a1e9b482e9db30c94e.bindPopup(popup_ddcaebd90b22531fc11252aac7865445)
+        ;
+
+        
+    
+    
+                marker_666be456ef04b2a1e9b482e9db30c94e.setIcon(icon_3f153f1c7a64f4d82af2747a847940b2);
+            
+    
+            var marker_12337024efbdbe440dbc0e9efba1f54f = L.marker(
+                [17.9212, -84.3456],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_e1e4750b444b9ce386b98c0313580737 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_18dd1b0e35ac2d41e830aca6817d68e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3ffcea491ca29ee0fc1cbd33ee3ba919 = $(`<div id="html_3ffcea491ca29ee0fc1cbd33ee3ba919" style="width: 100.0%; height: 100.0%;">Lugar: 228 km NE of Savannah Bight, Honduras <br> Magnitud: 4.6</div>`)[0];
+                popup_18dd1b0e35ac2d41e830aca6817d68e1.setContent(html_3ffcea491ca29ee0fc1cbd33ee3ba919);
+            
+        
+
+        marker_12337024efbdbe440dbc0e9efba1f54f.bindPopup(popup_18dd1b0e35ac2d41e830aca6817d68e1)
+        ;
+
+        
+    
+    
+                marker_12337024efbdbe440dbc0e9efba1f54f.setIcon(icon_e1e4750b444b9ce386b98c0313580737);
+            
+    
+            var marker_6378120d8fb652e9942f9c2b615bf0c9 = L.marker(
+                [-14.7708, -74.1584],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_b5b0458554c5659ac89576d2b71edfcc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb6f2aadf0d779590ba91c166d6867a0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f433e1d90a8a68d04179a627c080b356 = $(`<div id="html_f433e1d90a8a68d04179a627c080b356" style="width: 100.0%; height: 100.0%;">Lugar: 6 km W of San Pedro, Peru <br> Magnitud: 6</div>`)[0];
+                popup_fb6f2aadf0d779590ba91c166d6867a0.setContent(html_f433e1d90a8a68d04179a627c080b356);
+            
+        
+
+        marker_6378120d8fb652e9942f9c2b615bf0c9.bindPopup(popup_fb6f2aadf0d779590ba91c166d6867a0)
+        ;
+
+        
+    
+    
+                marker_6378120d8fb652e9942f9c2b615bf0c9.setIcon(icon_b5b0458554c5659ac89576d2b71edfcc);
+            
+    
+            var marker_1f7dcadcde16952a49e081e927bfcf58 = L.marker(
+                [-35.0302, -107.1345],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_349496c69e4b63d66aa2291cffce15bf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a36d27e245b3f25446c6da26941546dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31bd8e4c574e6677a10576c7bb5d6246 = $(`<div id="html_31bd8e4c574e6677a10576c7bb5d6246" style="width: 100.0%; height: 100.0%;">Lugar: southern East Pacific Rise <br> Magnitud: 5</div>`)[0];
+                popup_a36d27e245b3f25446c6da26941546dc.setContent(html_31bd8e4c574e6677a10576c7bb5d6246);
+            
+        
+
+        marker_1f7dcadcde16952a49e081e927bfcf58.bindPopup(popup_a36d27e245b3f25446c6da26941546dc)
+        ;
+
+        
+    
+    
+                marker_1f7dcadcde16952a49e081e927bfcf58.setIcon(icon_349496c69e4b63d66aa2291cffce15bf);
+            
+    
+            var marker_234f580a3f2422ec0209503663dde98f = L.marker(
+                [-23.5362, 179.9184],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_1a2a834760526a232d4aac9404b6bb52 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_192c2bf6d1d6ed1a06c13ff341148f39 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e71b8dc37688e043f82768c9cf80ba7 = $(`<div id="html_3e71b8dc37688e043f82768c9cf80ba7" style="width: 100.0%; height: 100.0%;">Lugar: south of the Fiji Islands <br> Magnitud: 4.8</div>`)[0];
+                popup_192c2bf6d1d6ed1a06c13ff341148f39.setContent(html_3e71b8dc37688e043f82768c9cf80ba7);
+            
+        
+
+        marker_234f580a3f2422ec0209503663dde98f.bindPopup(popup_192c2bf6d1d6ed1a06c13ff341148f39)
+        ;
+
+        
+    
+    
+                marker_234f580a3f2422ec0209503663dde98f.setIcon(icon_1a2a834760526a232d4aac9404b6bb52);
+            
+    
+            var marker_b0fd75a93fa7fc0b5fde135ad83af571 = L.marker(
+                [-57.115, -67.5915],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_4b2601083477636189f006d7b6c57327 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bcad5b09aa831941e8576fee81a50d1f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4df3bbd2fd305ae0603e2710addcc6d3 = $(`<div id="html_4df3bbd2fd305ae0603e2710addcc6d3" style="width: 100.0%; height: 100.0%;">Lugar: 260 km S of Ushuaia, Argentina <br> Magnitud: 4.5</div>`)[0];
+                popup_bcad5b09aa831941e8576fee81a50d1f.setContent(html_4df3bbd2fd305ae0603e2710addcc6d3);
+            
+        
+
+        marker_b0fd75a93fa7fc0b5fde135ad83af571.bindPopup(popup_bcad5b09aa831941e8576fee81a50d1f)
+        ;
+
+        
+    
+    
+                marker_b0fd75a93fa7fc0b5fde135ad83af571.setIcon(icon_4b2601083477636189f006d7b6c57327);
+            
+    
+            var marker_a62655bc915b73619e42b2656ab1e5e5 = L.marker(
+                [-3.5251, 145.3506],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_dc74d70f11b5a4df3750c0958cbb2908 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0f29731236922bf186e68b6e524b422a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3c4b8343be56ec60749eea35ff0dce89 = $(`<div id="html_3c4b8343be56ec60749eea35ff0dce89" style="width: 100.0%; height: 100.0%;">Lugar: 154 km ENE of Angoram, Papua New Guinea <br> Magnitud: 5.1</div>`)[0];
+                popup_0f29731236922bf186e68b6e524b422a.setContent(html_3c4b8343be56ec60749eea35ff0dce89);
+            
+        
+
+        marker_a62655bc915b73619e42b2656ab1e5e5.bindPopup(popup_0f29731236922bf186e68b6e524b422a)
+        ;
+
+        
+    
+    
+                marker_a62655bc915b73619e42b2656ab1e5e5.setIcon(icon_dc74d70f11b5a4df3750c0958cbb2908);
+            
+    
+            var marker_18ce8c9552b2be144e4551a72809f590 = L.marker(
+                [9.8417, 122.2132],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_182767752cdda9cd850014fc18eab8fb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_09f464300457a8c534cc5ca2b3ae49dd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e946fc9dbc16277bb5a22f9c560a134c = $(`<div id="html_e946fc9dbc16277bb5a22f9c560a134c" style="width: 100.0%; height: 100.0%;">Lugar: 20 km W of Cartagena, Philippines <br> Magnitud: 5.1</div>`)[0];
+                popup_09f464300457a8c534cc5ca2b3ae49dd.setContent(html_e946fc9dbc16277bb5a22f9c560a134c);
+            
+        
+
+        marker_18ce8c9552b2be144e4551a72809f590.bindPopup(popup_09f464300457a8c534cc5ca2b3ae49dd)
+        ;
+
+        
+    
+    
+                marker_18ce8c9552b2be144e4551a72809f590.setIcon(icon_182767752cdda9cd850014fc18eab8fb);
+            
+    
+            var marker_be86c96b1eb15bb4b25a540cdf20aae2 = L.marker(
+                [-31.822, -178.5715],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_9af451a0096185843e8f7068a653ddca = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c6c10f78e9e7bc9872f9907442ac4a39 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8f1c4bb97ef77bee06e4ff95d98b6440 = $(`<div id="html_8f1c4bb97ef77bee06e4ff95d98b6440" style="width: 100.0%; height: 100.0%;">Lugar: Kermadec Islands region <br> Magnitud: 4.9</div>`)[0];
+                popup_c6c10f78e9e7bc9872f9907442ac4a39.setContent(html_8f1c4bb97ef77bee06e4ff95d98b6440);
+            
+        
+
+        marker_be86c96b1eb15bb4b25a540cdf20aae2.bindPopup(popup_c6c10f78e9e7bc9872f9907442ac4a39)
+        ;
+
+        
+    
+    
+                marker_be86c96b1eb15bb4b25a540cdf20aae2.setIcon(icon_9af451a0096185843e8f7068a653ddca);
+            
+    
+            var marker_f527cbc8e7487bcdb9e797c3d6ffaae2 = L.marker(
+                [-4.7223, 153.0394],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_26d7c02ad1b15aabcb7757cdf5370d9d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fc7520097021b14906bb4f000f5e53a3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_879eab4737a4863f8e3a349d35d870bc = $(`<div id="html_879eab4737a4863f8e3a349d35d870bc" style="width: 100.0%; height: 100.0%;">Lugar: 95 km ESE of Kokopo, Papua New Guinea <br> Magnitud: 4.6</div>`)[0];
+                popup_fc7520097021b14906bb4f000f5e53a3.setContent(html_879eab4737a4863f8e3a349d35d870bc);
+            
+        
+
+        marker_f527cbc8e7487bcdb9e797c3d6ffaae2.bindPopup(popup_fc7520097021b14906bb4f000f5e53a3)
+        ;
+
+        
+    
+    
+                marker_f527cbc8e7487bcdb9e797c3d6ffaae2.setIcon(icon_26d7c02ad1b15aabcb7757cdf5370d9d);
+            
+    
+            var marker_f3e235494b829c1c4b12d3caa28eef7b = L.marker(
+                [-35.5039, -105.6706],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_510d92aae45bb03d890c8ba805e8cb1a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d0dcea5f5e5fdf4945dc1d3baeb823c5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a3134f9c5ae5e7531edcbd4547153428 = $(`<div id="html_a3134f9c5ae5e7531edcbd4547153428" style="width: 100.0%; height: 100.0%;">Lugar: southern East Pacific Rise <br> Magnitud: 4.9</div>`)[0];
+                popup_d0dcea5f5e5fdf4945dc1d3baeb823c5.setContent(html_a3134f9c5ae5e7531edcbd4547153428);
+            
+        
+
+        marker_f3e235494b829c1c4b12d3caa28eef7b.bindPopup(popup_d0dcea5f5e5fdf4945dc1d3baeb823c5)
+        ;
+
+        
+    
+    
+                marker_f3e235494b829c1c4b12d3caa28eef7b.setIcon(icon_510d92aae45bb03d890c8ba805e8cb1a);
+            
+    
+            var marker_45e15645461a74e4aa53609df8b880d5 = L.marker(
+                [-17.7351, 168.2687],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_e075c6208c4318e51597b5cc602cbd56 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5ccb5ff37eed774fe56ec0028d4ba2b5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f01c19de141d5db114d0d404b64be282 = $(`<div id="html_f01c19de141d5db114d0d404b64be282" style="width: 100.0%; height: 100.0%;">Lugar: 4 km W of Port-Vila, Vanuatu <br> Magnitud: 4.6</div>`)[0];
+                popup_5ccb5ff37eed774fe56ec0028d4ba2b5.setContent(html_f01c19de141d5db114d0d404b64be282);
+            
+        
+
+        marker_45e15645461a74e4aa53609df8b880d5.bindPopup(popup_5ccb5ff37eed774fe56ec0028d4ba2b5)
+        ;
+
+        
+    
+    
+                marker_45e15645461a74e4aa53609df8b880d5.setIcon(icon_e075c6208c4318e51597b5cc602cbd56);
+            
+    
+            var marker_c276f5b6ca5a3d626cd403f4f6738bcb = L.marker(
+                [-30.5231, -177.9231],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_4f01900a07e5425da416f3063becb64c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d7191198ad036253478c2dfdff7d1bdf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_95a57c1ea8040b0c9e8aa8ddefe5a3c4 = $(`<div id="html_95a57c1ea8040b0c9e8aa8ddefe5a3c4" style="width: 100.0%; height: 100.0%;">Lugar: Kermadec Islands, New Zealand <br> Magnitud: 4.9</div>`)[0];
+                popup_d7191198ad036253478c2dfdff7d1bdf.setContent(html_95a57c1ea8040b0c9e8aa8ddefe5a3c4);
+            
+        
+
+        marker_c276f5b6ca5a3d626cd403f4f6738bcb.bindPopup(popup_d7191198ad036253478c2dfdff7d1bdf)
+        ;
+
+        
+    
+    
+                marker_c276f5b6ca5a3d626cd403f4f6738bcb.setIcon(icon_4f01900a07e5425da416f3063becb64c);
+            
+    
+            var marker_4fe8d5b5ff226cf4dc1f6704d9632d9d = L.marker(
+                [-34.8835, -110.9607],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_182b32c7018466ee7aa5a38abe41b6d3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ffe850504ab6bf094206b331e5bd7853 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e9bb888e57e904d303a73a04036d7f52 = $(`<div id="html_e9bb888e57e904d303a73a04036d7f52" style="width: 100.0%; height: 100.0%;">Lugar: southern East Pacific Rise <br> Magnitud: 4.7</div>`)[0];
+                popup_ffe850504ab6bf094206b331e5bd7853.setContent(html_e9bb888e57e904d303a73a04036d7f52);
+            
+        
+
+        marker_4fe8d5b5ff226cf4dc1f6704d9632d9d.bindPopup(popup_ffe850504ab6bf094206b331e5bd7853)
+        ;
+
+        
+    
+    
+                marker_4fe8d5b5ff226cf4dc1f6704d9632d9d.setIcon(icon_182b32c7018466ee7aa5a38abe41b6d3);
+            
+    
+            var marker_dcc2c81f49ae2cacfb5a17224f069947 = L.marker(
+                [21.8525, 103.107],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_405f6142cb8189f858dea88570dc70c5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dd543d69802ff2198a29388ebea398e3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_84ef57eeacf5b3857a7f6d4a59d992c7 = $(`<div id="html_84ef57eeacf5b3857a7f6d4a59d992c7" style="width: 100.0%; height: 100.0%;">Lugar: 16 km S of Mường Lay, Vietnam <br> Magnitud: 4.5</div>`)[0];
+                popup_dd543d69802ff2198a29388ebea398e3.setContent(html_84ef57eeacf5b3857a7f6d4a59d992c7);
+            
+        
+
+        marker_dcc2c81f49ae2cacfb5a17224f069947.bindPopup(popup_dd543d69802ff2198a29388ebea398e3)
+        ;
+
+        
+    
+    
+                marker_dcc2c81f49ae2cacfb5a17224f069947.setIcon(icon_405f6142cb8189f858dea88570dc70c5);
+            
+    
+            var marker_2b93bde5ba16155e8a20e2052d081467 = L.marker(
+                [25.1122, 98.1503],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_e9a27155937d9e4a1f3f53f57e10333e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_20a7a6f0e87a5dbc64f25e4b201d6817 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_834fe13cf0aed9c25735bdbf5038b2f4 = $(`<div id="html_834fe13cf0aed9c25735bdbf5038b2f4" style="width: 100.0%; height: 100.0%;">Lugar: 25 km WNW of Zhonghe, China <br> Magnitud: 4.6</div>`)[0];
+                popup_20a7a6f0e87a5dbc64f25e4b201d6817.setContent(html_834fe13cf0aed9c25735bdbf5038b2f4);
+            
+        
+
+        marker_2b93bde5ba16155e8a20e2052d081467.bindPopup(popup_20a7a6f0e87a5dbc64f25e4b201d6817)
+        ;
+
+        
+    
+    
+                marker_2b93bde5ba16155e8a20e2052d081467.setIcon(icon_e9a27155937d9e4a1f3f53f57e10333e);
+            
+    
+            var marker_2b08a88210d32cd7744f6a5a9128cb96 = L.marker(
+                [-8.8801, 33.4259],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_52ad2753305ac258dbc200492aaf282d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_74931c368af2e47163f29d691b6c1482 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4f066db055ffdfe4fbd7e5c3a5ce3952 = $(`<div id="html_4f066db055ffdfe4fbd7e5c3a5ce3952" style="width: 100.0%; height: 100.0%;">Lugar: 3 km NW of Mbeya, Tanzania <br> Magnitud: 4.7</div>`)[0];
+                popup_74931c368af2e47163f29d691b6c1482.setContent(html_4f066db055ffdfe4fbd7e5c3a5ce3952);
+            
+        
+
+        marker_2b08a88210d32cd7744f6a5a9128cb96.bindPopup(popup_74931c368af2e47163f29d691b6c1482)
+        ;
+
+        
+    
+    
+                marker_2b08a88210d32cd7744f6a5a9128cb96.setIcon(icon_52ad2753305ac258dbc200492aaf282d);
+            
+    
+            var marker_c3a33840cf2031557f2f4914c52f287a = L.marker(
+                [-55.8398, -27.8597],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_798ece77efcf35e131b6d724969582cc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_07976756f4931162fb8847837726b440 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_939ca9c5e9e6d35c3e8c5ef100ed97f7 = $(`<div id="html_939ca9c5e9e6d35c3e8c5ef100ed97f7" style="width: 100.0%; height: 100.0%;">Lugar: South Sandwich Islands region <br> Magnitud: 5</div>`)[0];
+                popup_07976756f4931162fb8847837726b440.setContent(html_939ca9c5e9e6d35c3e8c5ef100ed97f7);
+            
+        
+
+        marker_c3a33840cf2031557f2f4914c52f287a.bindPopup(popup_07976756f4931162fb8847837726b440)
+        ;
+
+        
+    
+    
+                marker_c3a33840cf2031557f2f4914c52f287a.setIcon(icon_798ece77efcf35e131b6d724969582cc);
+            
+    
+            var marker_6f89ac28e48fdae61c22b04107b9d3c2 = L.marker(
+                [0.5791, 121.6147],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_ca2f8f1abd5054d548cd0d4f5cd426ff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_53bde352016cb380a8c4d4d9741b0bc5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_574ab82c0d9026f1ad750efb432d0c33 = $(`<div id="html_574ab82c0d9026f1ad750efb432d0c33" style="width: 100.0%; height: 100.0%;">Lugar: 161 km W of Gorontalo, Indonesia <br> Magnitud: 4.6</div>`)[0];
+                popup_53bde352016cb380a8c4d4d9741b0bc5.setContent(html_574ab82c0d9026f1ad750efb432d0c33);
+            
+        
+
+        marker_6f89ac28e48fdae61c22b04107b9d3c2.bindPopup(popup_53bde352016cb380a8c4d4d9741b0bc5)
+        ;
+
+        
+    
+    
+                marker_6f89ac28e48fdae61c22b04107b9d3c2.setIcon(icon_ca2f8f1abd5054d548cd0d4f5cd426ff);
+            
+    
+            var marker_52e56ebbe86fa754a76dffbd3541352e = L.marker(
+                [-54.6299, -135.4604],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_14bc707e71beee315b732fd9ae2cab3c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3e390d85c8d106842312ef955c242a06 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e5c47a4c123857e825f19ea717df55e6 = $(`<div id="html_e5c47a4c123857e825f19ea717df55e6" style="width: 100.0%; height: 100.0%;">Lugar: Pacific-Antarctic Ridge <br> Magnitud: 4.9</div>`)[0];
+                popup_3e390d85c8d106842312ef955c242a06.setContent(html_e5c47a4c123857e825f19ea717df55e6);
+            
+        
+
+        marker_52e56ebbe86fa754a76dffbd3541352e.bindPopup(popup_3e390d85c8d106842312ef955c242a06)
+        ;
+
+        
+    
+    
+                marker_52e56ebbe86fa754a76dffbd3541352e.setIcon(icon_14bc707e71beee315b732fd9ae2cab3c);
+            
+    
+            var marker_e150a9a018a797175b3638fff7919df7 = L.marker(
+                [42.7988, 143.3203],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_94db994b41701b4b3ca4d921003ffd66 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fdfbf9a0bcfad359034ac1815eefe766 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_179481b7cca7b5a7dee57b2efdb49a51 = $(`<div id="html_179481b7cca7b5a7dee57b2efdb49a51" style="width: 100.0%; height: 100.0%;">Lugar: 16 km SE of Obihiro, Japan <br> Magnitud: 5</div>`)[0];
+                popup_fdfbf9a0bcfad359034ac1815eefe766.setContent(html_179481b7cca7b5a7dee57b2efdb49a51);
+            
+        
+
+        marker_e150a9a018a797175b3638fff7919df7.bindPopup(popup_fdfbf9a0bcfad359034ac1815eefe766)
+        ;
+
+        
+    
+    
+                marker_e150a9a018a797175b3638fff7919df7.setIcon(icon_94db994b41701b4b3ca4d921003ffd66);
+            
+    
+            var marker_b6982523ad058be853840dec687cb273 = L.marker(
+                [-55.2407, -135.678],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_a3b5177d5aa21f45c42e3a6f41217f4f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4dcfda8c367127a87c4e9d995efdd186 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_634958b029a6fcbfbd324887fea214f5 = $(`<div id="html_634958b029a6fcbfbd324887fea214f5" style="width: 100.0%; height: 100.0%;">Lugar: Pacific-Antarctic Ridge <br> Magnitud: 5</div>`)[0];
+                popup_4dcfda8c367127a87c4e9d995efdd186.setContent(html_634958b029a6fcbfbd324887fea214f5);
+            
+        
+
+        marker_b6982523ad058be853840dec687cb273.bindPopup(popup_4dcfda8c367127a87c4e9d995efdd186)
+        ;
+
+        
+    
+    
+                marker_b6982523ad058be853840dec687cb273.setIcon(icon_a3b5177d5aa21f45c42e3a6f41217f4f);
+            
+    
+            var marker_3556c6911e48adec14c25b41493c9af6 = L.marker(
+                [12.5495, 142.2959],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_583331b10730689d33a147a8a9e5835d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_26211eacb186a0b10c08c421c878c593 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7fa1e2e9e7702d06bde56d05cdc74806 = $(`<div id="html_7fa1e2e9e7702d06bde56d05cdc74806" style="width: 100.0%; height: 100.0%;">Lugar: 269 km WSW of Merizo Village, Guam <br> Magnitud: 4.7</div>`)[0];
+                popup_26211eacb186a0b10c08c421c878c593.setContent(html_7fa1e2e9e7702d06bde56d05cdc74806);
+            
+        
+
+        marker_3556c6911e48adec14c25b41493c9af6.bindPopup(popup_26211eacb186a0b10c08c421c878c593)
+        ;
+
+        
+    
+    
+                marker_3556c6911e48adec14c25b41493c9af6.setIcon(icon_583331b10730689d33a147a8a9e5835d);
+            
+    
+            var marker_34539085fdd1502534fd2e8f504a2d69 = L.marker(
+                [39.1347, 33.2008],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_6ad5a5c9eeac05507198f6192f3dd688 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_32c6075838c478011f7e9fa87d097fe5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ccae2eebb4b51ca3e72dd86956dc00a9 = $(`<div id="html_ccae2eebb4b51ca3e72dd86956dc00a9" style="width: 100.0%; height: 100.0%;">Lugar: 11 km ENE of Kulu, Turkey <br> Magnitud: 5</div>`)[0];
+                popup_32c6075838c478011f7e9fa87d097fe5.setContent(html_ccae2eebb4b51ca3e72dd86956dc00a9);
+            
+        
+
+        marker_34539085fdd1502534fd2e8f504a2d69.bindPopup(popup_32c6075838c478011f7e9fa87d097fe5)
+        ;
+
+        
+    
+    
+                marker_34539085fdd1502534fd2e8f504a2d69.setIcon(icon_6ad5a5c9eeac05507198f6192f3dd688);
+            
+    
+            var marker_4a5ed4a7c5710a25921e0f30883b2c2e = L.marker(
+                [-20.6167, -177.8624],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_b756e38c3f2e0f39664b865e60d450b6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1d34e41b67be9c559c0191fd0654b357 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c0deda62fbf268f25b720d1fcb01b8c4 = $(`<div id="html_c0deda62fbf268f25b720d1fcb01b8c4" style="width: 100.0%; height: 100.0%;">Lugar: 273 km WNW of Houma, Tonga <br> Magnitud: 4.5</div>`)[0];
+                popup_1d34e41b67be9c559c0191fd0654b357.setContent(html_c0deda62fbf268f25b720d1fcb01b8c4);
+            
+        
+
+        marker_4a5ed4a7c5710a25921e0f30883b2c2e.bindPopup(popup_1d34e41b67be9c559c0191fd0654b357)
+        ;
+
+        
+    
+    
+                marker_4a5ed4a7c5710a25921e0f30883b2c2e.setIcon(icon_b756e38c3f2e0f39664b865e60d450b6);
+            
+    
+            var marker_c6d978ebd05390ab2723580f90065bd4 = L.marker(
+                [-7.1455, 126.0958],
+                {
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var icon_64920c11dc51ce98a235f8e33dd576e3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "fire",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_786a11827d3f577ab88dcffdcba214bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_35f9d95e44e1f7348907f922797056a3 = $(`<div id="html_35f9d95e44e1f7348907f922797056a3" style="width: 100.0%; height: 100.0%;">Lugar: 151 km N of Manatutu, Timor Leste <br> Magnitud: 5.9</div>`)[0];
+                popup_786a11827d3f577ab88dcffdcba214bf.setContent(html_35f9d95e44e1f7348907f922797056a3);
+            
+        
+
+        marker_c6d978ebd05390ab2723580f90065bd4.bindPopup(popup_786a11827d3f577ab88dcffdcba214bf)
+        ;
+
+        
+    
+    
+                marker_c6d978ebd05390ab2723580f90065bd4.setIcon(icon_64920c11dc51ce98a235f8e33dd576e3);
+            
+    
+            var heat_map_3ea49edac2611402e7b2defa3bec843e = L.heatLayer(
+                [[17.2273, 147.1652], [-56.8127, -25.6599], [-5.449, 152.3028], [-16.2404, -174.1856], [31.2952, 141.0092], [-30.6338, -178.7672], [-9.2164, 123.7709], [-56.9591, -67.2109], [-54.7948, -130.1497], [-56.7812, -67.3921], [-21.064, -179.2534], [-17.3128, 66.2824], [0.7402, -26.0206], [-3.7535, 144.8032], [-23.3039, -179.9541], [-18.1089, -69.5096], [35.3184, -36.0813], [-31.1409, -178.4542], [-23.9821, -66.9146], [-11.0263, 111.1469], [-23.9058, -179.4045], [41.8231, 88.1839], [8.8077, 126.6228], [-24.6147, -174.9693], [-7.1508, -13.0616], [-18.0225, -69.9229], [-35.7303, -102.9849], [1.1557, 97.1522], [1.0269, 97.1362], [-30.1691, -177.2789], [7.467, 125.7568], [37.2086, 141.4316], [-7.7179, 130.0664], [38.7221, 23.5906], [-14.0896, 167.3017], [19.0069, 93.3524], [25.4292, 141.3711], [33.6762, 90.7353], [-6.2117, 147.6192], [58.0797, -149.2233], [-17.5835, -174.506], [56.1443, 117.2397], [-10.0783, 116.13], [-11.2879, 118.3023], [8.6389, 123.0886], [-53.0303, -47.2618], [43.0115, 146.467], [9.0947, -81.4825], [2.5791, 96.0257], [-17.5867, -174.3942], [-59.2601, -26.1133], [21.3995, 96.0381], [54.1937, -159.868], [17.9212, -84.3456], [-14.7708, -74.1584], [-35.0302, -107.1345], [-23.5362, 179.9184], [-57.115, -67.5915], [-3.5251, 145.3506], [9.8417, 122.2132], [-31.822, -178.5715], [-4.7223, 153.0394], [-35.5039, -105.6706], [-17.7351, 168.2687], [-30.5231, -177.9231], [-34.8835, -110.9607], [21.8525, 103.107], [25.1122, 98.1503], [-8.8801, 33.4259], [-55.8398, -27.8597], [0.5791, 121.6147], [-54.6299, -135.4604], [42.7988, 143.3203], [-55.2407, -135.678], [12.5495, 142.2959], [39.1347, 33.2008], [-20.6167, -177.8624], [-7.1455, 126.0958]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 25,
+  "blur": 15,
+}
+            );
+        
+    
+            heat_map_3ea49edac2611402e7b2defa3bec843e.addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var tile_layer_889cb421e27944376a234b62bf52ba52 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_889cb421e27944376a234b62bf52ba52.addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var tile_layer_c3e9c8c90c5314d74e844a82b004d2d6 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c3e9c8c90c5314d74e844a82b004d2d6.addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var tile_layer_786ff2712168b6e604b93c2d2c4d5c24 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_786ff2712168b6e604b93c2d2c4d5c24.addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var tile_layer_017845693aedc4c254524645167c994b = L.tileLayer(
+                "https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 17,
+  "maxNativeZoom": 17,
+  "noWrap": false,
+  "attribution": "Map data: \u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors, \u003ca href=\"http://viewfinderpanoramas.org\"\u003eSRTM\u003c/a\u003e | Map style: \u0026copy; \u003ca href=\"https://opentopomap.org\"\u003eOpenTopoMap\u003c/a\u003e (\u003ca href=\"https://creativecommons.org/licenses/by-sa/3.0/\"\u003eCC-BY-SA\u003c/a\u003e)",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_017845693aedc4c254524645167c994b.addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var tile_layer_706cea775d2d91001e28a0c93fbb4025 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/NatGeo_World_Map/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 16,
+  "maxNativeZoom": 16,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; National Geographic, Esri, DeLorme, NAVTEQ, UNEP-WCMC, USGS, NASA, ESA, METI, NRCAN, GEBCO, NOAA, iPC",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_706cea775d2d91001e28a0c93fbb4025.addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+        
+    
+            var tile_layer_0767a620ef50e04414acfc23865b880a = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/NatGeo_World_Map/MapServer/tile/{z}/{y}/{x}",
+                {"attribution": "Tiles \u0026copy; Esri \u0026mdash; National Geographic, Esri, DeLorme, NAVTEQ, UNEP-WCMC, USGS, NASA, ESA, METI, NRCAN, GEBCO, NOAA, iPC", "detect_retina": false, "max_native_zoom": 16, "max_zoom": 16, "min_zoom": 0, "no_wrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+            var mini_map_1652b4b89ce48ff8106b7e303424ae49 = new L.Control.MiniMap(
+                tile_layer_0767a620ef50e04414acfc23865b880a,
+                {
+  "position": "bottomright",
+  "width": 150,
+  "height": 150,
+  "collapsedWidth": 25,
+  "collapsedHeight": 25,
+  "zoomLevelOffset": -5,
+  "centerFixed": false,
+  "zoomAnimation": false,
+  "toggleDisplay": true,
+  "autoToggleDisplay": false,
+  "minimized": false,
+}
+            );
+            map_018d08bf37a0dabfb96de2ba685fea9e.addControl(mini_map_1652b4b89ce48ff8106b7e303424ae49);
+        
+    
+            var layer_control_31b3c40cea0cdeb6ccb55aac8e012e13_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_c4bec5c79600a7df8048b1588ab298d9,
+                    "Open Street Map" : tile_layer_889cb421e27944376a234b62bf52ba52,
+                    "CartoDB Positron" : tile_layer_c3e9c8c90c5314d74e844a82b004d2d6,
+                    "CartoDB Dark" : tile_layer_786ff2712168b6e604b93c2d2c4d5c24,
+                    "OpenTopoMap" : tile_layer_017845693aedc4c254524645167c994b,
+                    "Esri.NatGeoWorldMap" : tile_layer_706cea775d2d91001e28a0c93fbb4025,
+                },
+                overlays :  {
+                    "macro_element_3ea49edac2611402e7b2defa3bec843e" : heat_map_3ea49edac2611402e7b2defa3bec843e,
+                },
+            };
+            let layer_control_31b3c40cea0cdeb6ccb55aac8e012e13 = L.control.layers(
+                layer_control_31b3c40cea0cdeb6ccb55aac8e012e13_layers.base_layers,
+                layer_control_31b3c40cea0cdeb6ccb55aac8e012e13_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_018d08bf37a0dabfb96de2ba685fea9e);
+
+        
+</script>
+</html>
